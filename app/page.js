@@ -88,7 +88,6 @@ export default function Home() {
           >
             <FaGithub className="w-16 h-16 mx-auto mb-4 opacity-20" />
             <p>Search for a GitHub user to see their profile</p>
-            <p className="text-sm mt-2">Try: "torvalds", "gaearon", "vercel"</p>
           </motion.div>
         )}
       </div>
